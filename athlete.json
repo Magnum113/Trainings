@@ -1,0 +1,43 @@
+{
+  "name": "Атлет",
+  "age": 26,
+  "gender": "male",
+  "sport": "выносливость и трейлы",
+  "completed_runs": [
+    {
+      "distance_km": 50,
+      "duration_hours": 9,
+      "elevation_gain_m": 1317
+    },
+    {
+      "distance_km": 40,
+      "duration_hours": 9,
+      "elevation_gain_m": 1429
+    }
+  ],
+  "regular_runs": {
+    "min_distance_km": 8,
+    "max_distance_km": 15
+  },
+  "metrics": {
+    "vo2_max": 51,
+    "threshold_pace_per_km": "5:24"
+  },
+  "goals": [
+    "поддерживать форму",
+    "улучшать скорость",
+    "избегать перегруза",
+    "осознанно тренироваться"
+  ],
+  "training_types": ["бег (асфальт)", "бег (трейл)", "велосипед"],
+  "subjective_wellbeing": "важно",
+  "trail_experience": true,
+  "strength_weaknesses": {
+    "strengths": ["выносливость", "менталка"],
+    "weaknesses": ["икры", "резкие спуски"]
+  },
+  "recovery_profile": {
+    "volume_tolerance": "хорошо",
+    "intensity_sensitivity": "чувствителен к интенсивности подряд"
+  }
+}
